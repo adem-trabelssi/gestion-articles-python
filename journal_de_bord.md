@@ -4,9 +4,9 @@
 ChatGPT / Codex a proposé et préparé la première version du code et des documents. Les membres doivent compléter leurs noms et leurs contributions réelles après les essais.
 
 ## Difficultés rencontrées
-- Connexion à l'API : le nom de domaine n'a pas pu être résolu dans l'environnement de préparation. Le programme prévoit un délai et un message d'erreur. Réessayer sur un ordinateur connecté.
-- Tests Python : l'interpréteur n'était pas disponible dans l'environnement de préparation. Des tests automatisés ont été écrits. Les lancer avec Python installé et ajouter ici les résultats.
-- Saisie invalide : le menu prévoit un message et revient au choix suivant. Vérifier ce comportement pendant les essais.
+- Connexion à l'API : le premier essai a renvoyé « getaddrinfo failed » dans l'environnement de préparation. Après un nouvel essai avec accès réseau, 100 articles ont été reçus.
+- Tests Python : la commande Python locale ne lançait pas d'interpréteur. Une version portable officielle a permis d'exécuter les 4 tests avec succès.
+- Saisie invalide : un choix 9 a été testé. Le menu a affiché un message puis a continué. La recherche et le comptage ont également été vérifiés.
 
 ## Choix techniques
 Nous avons retenu JSON pour conserver des articles structurés. Le programme est séparé en modules pour faciliter la lecture. JSONPlaceholder fournit des données de démonstration accessibles sans clé.

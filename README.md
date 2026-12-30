@@ -32,4 +32,4 @@ Documentation : https://jsonplaceholder.typicode.com/ — route GET /posts. Serv
 
 ## Équipe
 
-À compléter par les membres avec leurs noms et leurs contributions.
+Étudiant indiqué : Adem Trabelsi. La première version a été préparée avec l'aide de ChatGPT / Codex. Voir la déclaration d'usage de l'IA.

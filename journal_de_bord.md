@@ -1,7 +1,7 @@
 # Journal de bord
 
 ## Répartition
-ChatGPT / Codex a proposé et préparé la première version du code et des documents. Les membres doivent compléter leurs noms et leurs contributions réelles après les essais.
+Étudiant indiqué : Adem Trabelsi. ChatGPT / Codex a proposé et préparé la première version du code et des documents. Aucune autre personne n'a été indiquée.
 
 ## Difficultés rencontrées
 - Connexion à l'API : le premier essai a renvoyé « getaddrinfo failed » dans l'environnement de préparation. Après un nouvel essai avec accès réseau, 100 articles ont été reçus.

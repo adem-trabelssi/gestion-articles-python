@@ -1,0 +1,14 @@
+[
+  {
+    "id": -1,
+    "titre": "Premier article de démonstration",
+    "contenu": "Exemple local pour tester le menu.",
+    "source": "local"
+  },
+  {
+    "id": -2,
+    "titre": "Découvrir Python",
+    "contenu": "Un deuxième exemple local.",
+    "source": "local"
+  }
+]
